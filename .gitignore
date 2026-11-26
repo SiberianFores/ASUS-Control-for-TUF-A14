@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Packaging artefacts
+*.zip
+*.7z
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Local configuration and logs
+config.local.json
+*.log
+
+# Generated screenshots that are not part of the documentation
+docs/tmp/

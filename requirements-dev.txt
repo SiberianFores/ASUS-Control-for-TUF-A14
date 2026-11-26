@@ -1,0 +1,5 @@
+# Build-time requirements only.  ASUSControl itself runs on the Python
+# standard library (ctypes + tkinter) and ships as a single executable, so a
+# normal user never installs anything.
+pyinstaller>=6.10
+pillow>=10.0
